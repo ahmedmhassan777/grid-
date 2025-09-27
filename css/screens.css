@@ -1,0 +1,16 @@
+@media screen and (max-width: 980px) {
+    .res-grid {
+        /* width: 100%; */
+        grid-template-columns: repeat(2, 1fr)!important;
+        grid-template-rows: repeat(6, 1fr) 0.4fr 0.6fr!important;
+
+        grid-template-areas: " block1 block1 "
+            "block2 block2"
+            "block3 block6"
+            "block4 block4"
+            "block8 block5"
+            "block7 block5"
+            "block9 block9"
+            "block10 block10" !important;
+    }
+}

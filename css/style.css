@@ -1,0 +1,498 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Fonts */
+
+.nunito- {
+  font-family: "Nunito", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.google-sans-code- {
+  font-family: "Google Sans Code", monospace;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: normal;
+}
+
+.open-sans- {
+  font-family: "Open Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 900;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 900;
+}
+.play-regular {
+  font-family: "Play", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.play-bold {
+  font-family: "Play", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
+
+h2{
+    font-family: "Google Sans Code", monospace;
+    letter-spacing: 2px;
+    color: black;
+    font-size: x-large;
+    font-weight: 500;
+}
+h5
+{
+    font-family: "Open Sans", sans-serif;
+    letter-spacing: 4px;
+    color: rgb(158, 158, 158);
+    font-size: small;
+    font-weight: 700;
+}
+p{
+    font-family: "Nunito", sans-serif;
+    letter-spacing: 2px;
+
+    color: gray;
+    font-size: medium;
+    font-weight: 400;
+}
+
+
+
+/* grid container */
+div.grid-container
+{
+    width: 100%;
+    /* height: 1000px; */
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    grid-template-rows: repeat(3,1fr) 0.5fr;
+
+    grid-template-areas: " block1 block1 block2 block2"
+    " block3 block4 block4 block5 "
+    " block6 block7 block7 block5 "
+    " block8 block9 block10 block10 ";
+}
+
+/* block1 */
+div.grid-container div.block1
+{
+    background-color: white;
+    width: 100%;
+    padding-top: 30px;
+    grid-area: block1;
+
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+
+}
+
+div.block1 div.b1-cont
+{
+    width: 30%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+}
+div.block1 div.b1-cont h5
+{
+    align-self: flex-start;
+}
+div.block1 div.b1-img
+{
+    width: 30%;
+    align-self: flex-end;
+}
+div.block1 div.b1-img img
+{
+    width: 100%;
+    display: block;
+}
+
+
+/* block2 */
+div.grid-container div.block2
+{
+    background-color: #F6F6F6;
+    grid-area: block2;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    row-gap: 15px;
+}
+div.block2 h2{
+    width: 50%;
+    font-size: 40px;
+    font-weight: 600;
+}
+div.block2 a
+{
+    font-family: "Nunito", sans-serif;
+    font-size: medium;
+    font-weight: 400;
+    color: #7BD3EA;
+}
+/* block3 */
+div.grid-container div.block3
+{
+    background-color: #EB8242;
+    padding: 30px;
+
+    grid-area: block3;
+    
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+    
+}
+
+div.block3 div.b3-cont
+{
+    width: 60%;
+    text-align: center;
+}
+div.block3 div.b3-cont h2
+{
+    color: white;
+    font-weight: 800;
+    padding-bottom: 20px;
+}
+div.block3 div.b3-cont a ,div.block6 a
+{
+    text-decoration: none;
+    font-family: "Open Sans", sans-serif;
+    letter-spacing: 2px;
+    color: yellow;
+    font-size: small;
+    font-weight: 700;
+}
+div.block3 div.b3-img
+{
+    width: 90%;
+}
+
+div.block3 div.b3-img img
+{
+    width: 100%;
+    display: block;
+}
+
+
+
+/* block4 */
+div.grid-container div.block4
+{
+    background-color:white;
+    padding-top: 30px;
+
+    overflow: hidden;
+    grid-area: block4;
+
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+}
+div.block4 div.b4-sec1, div.block4 div.b4-sec2
+{
+    width: 50%;
+    height: 100%;
+    padding-top: 50px;
+    display: flex;
+    flex-direction: column;
+    row-gap: 25px;
+}
+div.block4 div.b4-sec1
+{
+    width: 30%;
+    justify-content: space-between;
+}
+/* div.block4 div.b4-sec1 div.b4-cont
+{
+    width: 80%;
+}
+div.block4 div.b4-sec1 div.b4-img
+{
+    width: 80%;
+    align-self: flex-end;
+} */
+div.block4 div.b4-sec1 div.b4-cont h2
+{
+    padding-top: 15px;
+}
+div.block4 div.b4-sec2 p
+{
+    width: 70%;
+}
+div.block4 div.b4-sec2 a
+{
+    text-decoration: none;
+    font-family: "Open Sans", sans-serif;
+    letter-spacing: 2px;
+    color: #7BD3EA;
+    font-size: small;
+    font-weight: 700;
+}
+
+div.block4 div.b4-sec1 div.b4-img img
+{
+    width: 200%;
+    display: block;
+    position: relative;
+    right: 102%;
+}
+
+
+
+/* block5 */
+div.grid-container div.block5
+{
+    background-color: #9B7EBD;
+    grid-area: block5;
+    /* text-align: center; */
+    overflow: hidden;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    row-gap: 40px;
+
+}
+div.block5 div.b5-circle
+{
+    background-color: #7F55B1;
+    border-radius: 50%;
+    width: 400px;
+    height: 400px;
+    
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+    row-gap: 15px;
+}
+div.block5 div.b5-circle div.b5-logo
+{
+    width: 30%;
+    padding: 3px 1px 3px 35px;
+    border-radius: 50px;
+    background-color: #7965C1;
+    background-image: url(../images/flag_Shape.png);
+    background-repeat: no-repeat;
+    background-size: 15px;
+    background-position: 9px 50%;
+    
+}
+div.block5 div.b5-circle img
+{
+    width: 60%;
+}
+div.block5 div.b5-circle p
+{
+    font-size: 12px;
+    font-weight: 800;
+    color: white;
+}
+div.block5 h2
+{
+    color: white;
+    font-size: 45px;
+    font-weight: 900;
+}
+div.block5 > p
+{
+    color: white;
+    width: 80%;
+}
+div.block5 a
+{
+    text-decoration: none;
+    background-color: #FFCC00;
+    padding: 20px;
+    border-radius: 33px;
+
+    font-family: "Open Sans", sans-serif;
+    letter-spacing: 2px;
+    color: black;
+    font-size: small;
+    font-weight: 700;
+}
+
+
+
+/* block6 */
+div.grid-container div.block6
+{
+    background-color: white;
+    text-align: center;
+    grid-area: block6;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    row-gap: 25px;
+}
+ div.block6 img
+ {
+    width: 60%;
+    position: relative;
+    right: 26px;
+    top: 15px;
+ }
+ div.block6 a
+ {
+    color: #7BD3EA;
+
+ }
+/* block7 */
+div.grid-container div.block7
+{
+    background-color: #A1C2BD;
+    background-image: url(../images/5bc2f42d5a5ed97dab707e7e_UX.png);
+    background-size: 80%;
+    background-position: 50% 100%;
+    background-repeat: no-repeat;
+    grid-area: block7;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    row-gap: 25px;
+
+    position: relative;
+
+}
+div.block7 div.b7-logo
+{
+    padding: 5px 10px 5px 10px;
+    border-radius: 5px;
+    background-color: #EB8242;
+    position: absolute;
+    top: 15px;
+    left: 25px;
+}
+div.block7 div.b7-logo p{
+    font-size: 8px;
+    color: white;
+}
+div.block7 h2
+{
+    padding-block: 40px;
+    text-align: center;
+    width: 30%;
+    color: white;
+    font-weight: 800;
+}
+div.block7 img
+{
+    width: 85%;
+    display: block;
+    position: relative;
+    right: 10%;
+}
+
+/* block8 */
+div.grid-container div.block8
+{
+    background-color: #33A1E0;
+    grid-area: block8;
+
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+div.block8 div.b8-circle
+{
+    width: 250px;
+    height: 250px;
+    background-color: #3396D3;
+    border-radius: 50%;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    row-gap: 15px;
+}
+div.block8 div.b8-circle img
+{width: 20%;}
+div.block8 div.b8-circle h2
+{
+    width: 90%;
+    text-align: center;
+    color: white;
+}
+/* block9 */
+div.grid-container div.block9
+{
+    background-color: #F7F7F7;
+    grid-area: block9;
+    text-align: center;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    row-gap: 15px;
+
+}
+div.block9 div.b9-logo
+{
+    background-color: #08CB00;
+    border-radius: 5px;
+    padding: 5px 10px 5px 10px;
+}
+div.block9 div.b9-logo p
+{
+    font-size: 8px;
+    color: white;
+}
+
+div.block9 h2{
+    width: 70%;
+    color: black;
+}
+/* block10 */
+div.grid-container div.block10
+{
+    background-color: #37353E;
+    grid-area: block10;
+
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+div.block10 div.b10-img
+{
+    width: 40%;
+}
+
+div.block10 div.b10-img img
+{
+    width: 80%;
+    display: block;
+}
+div.block10 h2{
+    width: 40%;
+    color: white;
+}
